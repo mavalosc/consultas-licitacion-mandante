@@ -22,3 +22,7 @@ Copiar la carpeta a `~/.claude/skills/consultas-licitacion-mandante/`. Requiere 
 - `scripts/`: `init_trabajo.py`, `estado.py`, `aplicar_ronda.py`, `generar_envio.py`, `md2docx.py`, `eco_insertar_fila.py`, `auditar_documentos.py`, `similares.py`.
 
 Nació de una licitación real de obras previas y puesta en marcha de equipos eléctricos en minería (2026).
+
+## Licencia
+
+[MIT](LICENSE). Se entrega «tal cual», sin garantía: las respuestas que se publiquen a los oferentes son responsabilidad de quien las revisa y aprueba.
